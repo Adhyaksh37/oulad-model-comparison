@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SVM Variant Comparison</title>
+  <style>
+    body { font-family: Segoe UI, Tahoma, sans-serif; margin: 24px; background: #f8f9fb; color: #222; }
+    h1 { margin: 0 0 16px; }
+    .card { background: white; border-radius: 10px; padding: 16px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); margin-bottom: 18px; }
+    img { max-width: 100%; border-radius: 8px; border: 1px solid #ddd; }
+    table { border-collapse: collapse; width: 100%; }
+  </style>
+</head>
+<body>
+  <h1>SVM Variants Comparison Dashboard</h1>
+  <div class="card">
+    <h2>Accuracy and Runtime Graph</h2>
+    <img src="compare_accuracy_time.png" alt="Accuracy and runtime comparison">
+  </div>
+    <div class="card">
+        <h2>SVM CV Time Graph</h2>
+        <img src="compare_svm_cv_time.png" alt="SVM CV time comparison">
+    </div>
+  <div class="card">
+    <h2>Styled Metrics Table</h2>
+    <style type="text/css">
+#T_f94f3_row0_col3 {
+  background-color: #f7fcf5;
+  color: #000000;
+}
+#T_f94f3_row0_col4, #T_f94f3_row0_col5 {
+  background-color: #7f0000;
+  color: #f1f1f1;
+}
+#T_f94f3_row1_col3 {
+  background-color: #117b38;
+  color: #f1f1f1;
+}
+#T_f94f3_row1_col4 {
+  background-color: #fdcf99;
+  color: #000000;
+}
+#T_f94f3_row1_col5 {
+  background-color: #ef6548;
+  color: #f1f1f1;
+}
+#T_f94f3_row2_col3 {
+  background-color: #00441b;
+  color: #f1f1f1;
+}
+#T_f94f3_row2_col4, #T_f94f3_row2_col5 {
+  background-color: #fff7ec;
+  color: #000000;
+}
+</style>
+<table id="T_f94f3">
+  <caption>Comparison of SVM Variant Scripts</caption>
+  <thead>
+    <tr>
+      <th class="blank level0" >&nbsp;</th>
+      <th id="T_f94f3_level0_col0" class="col_heading level0 col0" >Variant</th>
+      <th id="T_f94f3_level0_col1" class="col_heading level0 col1" >Script</th>
+      <th id="T_f94f3_level0_col2" class="col_heading level0 col2" >SVM Type</th>
+      <th id="T_f94f3_level0_col3" class="col_heading level0 col3" >Accuracy (%)</th>
+      <th id="T_f94f3_level0_col4" class="col_heading level0 col4" >SVM CV Time (s)</th>
+      <th id="T_f94f3_level0_col5" class="col_heading level0 col5" >Total Runtime (s)</th>
+      <th id="T_f94f3_level0_col6" class="col_heading level0 col6" >Exit Code</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th id="T_f94f3_level0_row0" class="row_heading level0 row0" >0</th>
+      <td id="T_f94f3_row0_col0" class="data row0 col0" >Linear old</td>
+      <td id="T_f94f3_row0_col1" class="data row0 col1" >comparing_svm_linear_old.py</td>
+      <td id="T_f94f3_row0_col2" class="data row0 col2" >SVM (Linear — old)</td>
+      <td id="T_f94f3_row0_col3" class="data row0 col3" >92.61</td>
+      <td id="T_f94f3_row0_col4" class="data row0 col4" >31.20</td>
+      <td id="T_f94f3_row0_col5" class="data row0 col5" >334.55</td>
+      <td id="T_f94f3_row0_col6" class="data row0 col6" >0</td>
+    </tr>
+    <tr>
+      <th id="T_f94f3_level0_row1" class="row_heading level0 row1" >1</th>
+      <td id="T_f94f3_row1_col0" class="data row1 col0" >Improved RBF</td>
+      <td id="T_f94f3_row1_col1" class="data row1 col1" >comparing_svm_improved.py</td>
+      <td id="T_f94f3_row1_col2" class="data row1 col2" >SVM</td>
+      <td id="T_f94f3_row1_col3" class="data row1 col3" >93.93</td>
+      <td id="T_f94f3_row1_col4" class="data row1 col4" >56.90</td>
+      <td id="T_f94f3_row1_col5" class="data row1 col5" >3259.39</td>
+      <td id="T_f94f3_row1_col6" class="data row1 col6" >0</td>
+    </tr>
+    <tr>
+      <th id="T_f94f3_level0_row2" class="row_heading level0 row2" >2</th>
+      <td id="T_f94f3_row2_col0" class="data row2 col0" >All Features RBF</td>
+      <td id="T_f94f3_row2_col1" class="data row2 col1" >comparing_svm_all_features.py</td>
+      <td id="T_f94f3_row2_col2" class="data row2 col2" >SVM</td>
+      <td id="T_f94f3_row2_col3" class="data row2 col3" >94.23</td>
+      <td id="T_f94f3_row2_col4" class="data row2 col4" >66.60</td>
+      <td id="T_f94f3_row2_col5" class="data row2 col5" >8062.75</td>
+      <td id="T_f94f3_row2_col6" class="data row2 col6" >0</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+</body>
+</html>

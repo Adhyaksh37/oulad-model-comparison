@@ -1,0 +1,4 @@
+svm_model_name,svm_accuracy_pct,svm_cv_time_sec,best_model,best_accuracy_pct,variant,script,return_code,total_runtime_sec,stderr_len
+SVM (Linear — old),92.61,31.2,SVM (Linear — old),92.61,Linear old,comparing_svm_linear_old.py,0,334.5518161,0
+SVM,93.93,56.9,SVM,93.93,Improved RBF,comparing_svm_improved.py,0,3259.3932757000002,0
+SVM,94.23,66.6,SVM,94.23,All Features RBF,comparing_svm_all_features.py,0,8062.747481300001,0
